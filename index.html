@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convivio Navideño | PJ Nuestra Señora del Carmen</title>
+  <meta property="og:title" content="¡Estás invitado al Convivio Navideño!">
+  <meta property="og:description" content="Domingo 27, 2:00 PM. Confirma tu asistencia.">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@600;800&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <header class="portada">
+    <img class="logo entra" src="logo.png" alt="Logo de la Pastoral Juvenil Nuestra Señora del Carmen">
+    <p class="sobre entra">La Pastoral Juvenil Nuestra Señora del Carmen te invita al</p>
+    <h1 class="entra">Convivio Navideño</h1>
+    <img class="pesebre entra" src="Pesebre minimalista bajo la estrella сия.png" alt="Pesebre con María, José, el Niño Jesús y animales">
+  </header>
+
+  <main>
+    <section class="tarjeta mensaje revela">
+      <h2>Querido joven</h2>
+      <p>Jesús quiere nacer también en tu corazón. Ven a celebrar con nosotros una tarde de fe, amistad y alegría. ¡Tu presencia es el mejor regalo!</p>
+      <p class="firma">Con cariño, Pastoral Juvenil Nuestra Señora del Carmen</p>
+    </section>
+
+    <section class="tarjeta revela">
+      <h2>Indicaciones</h2>
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg>
+          <div><strong>Día</strong>Domingo 27 de diciembre</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg>
+          <div><strong>Hora</strong>2:00 PM</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div><strong>Lugar</strong>Centro Nutricional Santa Ana</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C5 8 7 1 12 9c5-8 7-1 0 0"/></svg>
+          <div><strong>Aporte</strong>L 100 por joven</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 7 10 11 10 18M17 3c0 7-10 11-10 18"/></svg>
+          <div><strong>Confirma antes del</strong>Viernes 25, 12:00 del mediodía</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="tarjeta revela">
+      <h2>Confirma tu asistencia</h2>
+      <form id="formulario">
+        <label for="nombre">Tu nombre completo</label>
+        <input type="text" id="nombre" name="nombre" maxlength="80" required autocomplete="name">
+        <input type="hidden" name="asistencia" value="Sí">
+        <button type="submit" id="boton">Confirmo mi asistencia</button>
+      </form>
+      <p id="estado" role="status"></p>
+    </section>
+  </main>
+
+  <footer>¡Feliz Navidad y que Dios te bendiga!</footer>
+  <script src="script.js"></script>
+</body>
+</html>
