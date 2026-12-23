@@ -14,16 +14,16 @@
 
   <header class="portada">
     <img class="logo entra" src="logo.png" alt="Logo de la Pastoral Juvenil Nuestra Señora del Carmen">
-    <p class="sobre entra">La Pastoral Juvenil Nuestra Señora del Carmen te invita al</p>
+    <p class="sobre entra">La Pastoral Juvenil te invita al</p>
     <h1 class="entra">Convivio Navideño</h1>
-    <img class="pesebre entra" src="Pesebre minimalista bajo la estrella сия.png" alt="Pesebre con María, José, el Niño Jesús y animales">
+    <img class="pesebre entra" src="pesebre.svg" alt="Pesebre con María, José, el Niño Jesús y animales">
   </header>
 
   <main>
     <section class="tarjeta mensaje revela">
       <h2>Querido joven</h2>
       <p>Jesús quiere nacer también en tu corazón. Ven a celebrar con nosotros una tarde de fe, amistad y alegría. ¡Tu presencia es el mejor regalo!</p>
-      <p class="firma">Con cariño, Pastoral Juvenil Nuestra Señora del Carmen</p>
+      <p class="firma">Con cariño, tu PJ</p>
     </section>
 
     <section class="tarjeta revela">
@@ -57,6 +57,18 @@
       <form id="formulario">
         <label for="nombre">Tu nombre completo</label>
         <input type="text" id="nombre" name="nombre" maxlength="80" required autocomplete="name">
+        <label for="grupo">Tu grupo de jóvenes</label>
+        <select id="grupo" name="grupo" required>
+          <option value="" disabled selected>Selecciona tu grupo</option>
+          <option>La Pimienta</option>
+          <option>Barrio Jocomico</option>
+          <option>Barrio El Centro</option>
+          <option>Barrio Las Brisas/Tatumbla</option>
+          <option>San Fernando</option>
+          <option>Monterrey</option>
+          <option>Pescadero</option>
+          <option>Barrio El Dorado/Guanacaste/El Salitre</option>
+        </select>
         <input type="hidden" name="asistencia" value="Sí">
         <button type="submit" id="boton">Confirmo mi asistencia</button>
       </form>

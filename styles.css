@@ -88,9 +88,11 @@ li svg {
 /* Formulario */
 label { display: block; margin-bottom: 8px; }
 
-input, button { width: 100%; padding: 14px; border-radius: 40px; font: inherit; }
+input, select, button { width: 100%; padding: 14px; border-radius: 40px; font: inherit; }
 
-input { text-align: center; background: var(--marfil); border: 2px solid var(--oro); }
+label[for="grupo"] { margin-top: 16px; }
+
+input, select { text-align: center; color: var(--noche); background: var(--marfil); border: 2px solid var(--oro); }
 
 button {
   margin-top: 18px;
@@ -106,7 +108,7 @@ button {
 }
 
 button:disabled { opacity: .6; cursor: default; animation: none; }
-input:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 #estado { margin-top: 14px; font-weight: 700; }
 .cerrado { display: none; }
 
