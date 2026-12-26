@@ -1,6 +1,6 @@
 const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbyCXJ4_zTJohtOFu5jBIwgXFBqnV_s9Iehrn0QPZ1LaWMgFvSSHqdPX8sZjM7X-5dIvFA/exec";
 // Cierre: viernes 25 de diciembre, 1:00 PM (hora de Honduras)
-const CIERRE = new Date("2026-12-25T13:00:00-06:00");
+const CIERRE = new Date("2026-12-25T23:55:00-06:00");
 
 const formulario = document.getElementById("formulario");
 const boton = document.getElementById("boton");
